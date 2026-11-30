@@ -1,13 +1,13 @@
 {
   "key": "cn_fund_002910",
   "code": "002910",
-  "name": "易方达供给改革混合",
+  "name": "易方达供给改革混合A",
   "source": "eastmoney",
   "caliber": "cumulative_nav",
-  "fetched_at": "2026-11-28T08:52:09",
+  "fetched_at": "2026-11-30T20:29:12",
   "first_date": "2017-01-24",
-  "last_date": "2026-11-26",
-  "n": 2379,
+  "last_date": "2026-11-29",
+  "n": 2380,
   "nav": [
     {
       "date": "2017-01-24",
@@ -16660,6 +16660,13 @@
       "close": 7.1439,
       "unit": 7.1439,
       "pct": 3.99,
+      "detail": null
+    },
+    {
+      "date": "2026-11-29",
+      "close": 7.231,
+      "unit": 7.231,
+      "pct": 1.22,
       "detail": null
     }
   ]
