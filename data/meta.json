@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T16:18:37.830228+00:00",
+  "updated_at": "2026-12-12T00:46:00.298966+00:00",
   "base_currency": "CNY",
   "caliber": "price_return",
   "source": "sina/tencent",
@@ -24,7 +24,7 @@
       "max_drawdown": -0.22235317226478102,
       "calmar": 0.05599276097849015,
       "n_obs": 449,
-      "appended": true,
+      "appended": false,
       "caliber": "price_return",
       "status": "ok"
     },
@@ -44,7 +44,7 @@
       "max_drawdown": -0.6479556479556479,
       "calmar": 0.13315897083451278,
       "n_obs": 447,
-      "appended": true,
+      "appended": false,
       "caliber": "price_return",
       "status": "ok"
     },
@@ -64,7 +64,7 @@
       "max_drawdown": -0.47512957699381386,
       "calmar": -0.0025963955645759433,
       "n_obs": 458,
-      "appended": true,
+      "appended": false,
       "caliber": "price_return",
       "status": "ok"
     },
@@ -84,7 +84,7 @@
       "max_drawdown": -0.4000664493220092,
       "calmar": 1.113932857518293,
       "n_obs": 450,
-      "appended": true,
+      "appended": false,
       "caliber": "price_return",
       "status": "ok"
     },
@@ -104,7 +104,7 @@
       "max_drawdown": -0.7358980524164462,
       "calmar": -0.0494454167193352,
       "n_obs": 447,
-      "appended": true,
+      "appended": false,
       "caliber": "price_return",
       "status": "ok"
     },
@@ -124,7 +124,7 @@
       "max_drawdown": -0.2847769028871391,
       "calmar": -0.12943147371451716,
       "n_obs": 447,
-      "appended": true,
+      "appended": false,
       "caliber": "price_return",
       "status": "ok"
     },
@@ -144,7 +144,7 @@
       "max_drawdown": -0.28648968776330075,
       "calmar": 0.1637233614148924,
       "n_obs": 449,
-      "appended": true,
+      "appended": false,
       "caliber": "price_return",
       "status": "ok"
     },
@@ -164,7 +164,7 @@
       "max_drawdown": -0.6438902743142144,
       "calmar": -0.538240753451353,
       "n_obs": 447,
-      "appended": true,
+      "appended": false,
       "caliber": "price_return",
       "status": "ok"
     },
@@ -175,16 +175,16 @@
       "type": "crypto",
       "start_date": "2025-04-11",
       "first_date": "2025-04-11",
-      "last_date": "2026-12-10",
+      "last_date": "2026-12-11",
       "base_close": 0.8938,
-      "last_close": 0.221,
-      "cum_return": -0.7527411053927053,
-      "market_value": 247258.8946072947,
-      "annualized": -0.5680415177048085,
-      "max_drawdown": -0.8066660834572653,
-      "calmar": -0.7041842087499909,
-      "n_obs": 600,
-      "appended": false,
+      "last_close": 0.2173,
+      "cum_return": -0.7568807339449541,
+      "market_value": 243119.26605504585,
+      "annualized": -0.5718037085456937,
+      "max_drawdown": -0.8099028956346777,
+      "calmar": -0.7060151428370949,
+      "n_obs": 601,
+      "appended": true,
       "caliber": "utc_daily_close",
       "status": "ok",
       "pair": "ONDOUSDT"
@@ -225,7 +225,7 @@
       "max_drawdown": -0.3020563471502591,
       "calmar": 0.6493705606098981,
       "n_obs": 458,
-      "appended": true,
+      "appended": false,
       "caliber": "price_return",
       "status": "ok"
     },
@@ -245,7 +245,7 @@
       "max_drawdown": -0.8647497337593184,
       "calmar": 0.18965891404980306,
       "n_obs": 451,
-      "appended": true,
+      "appended": false,
       "caliber": "price_return",
       "status": "ok"
     },
@@ -265,7 +265,7 @@
       "max_drawdown": -0.23907825252040338,
       "calmar": 0.4665182987897903,
       "n_obs": 447,
-      "appended": true,
+      "appended": false,
       "caliber": "price_return",
       "status": "ok"
     },
@@ -285,7 +285,7 @@
       "max_drawdown": -0.22659780503550675,
       "calmar": 0.6540577084324682,
       "n_obs": 449,
-      "appended": true,
+      "appended": false,
       "caliber": "price_return",
       "status": "ok"
     },
@@ -305,7 +305,7 @@
       "max_drawdown": -0.19142568407960192,
       "calmar": 0.6912258333650927,
       "n_obs": 458,
-      "appended": true,
+      "appended": false,
       "caliber": "price_return",
       "status": "ok"
     },
@@ -325,7 +325,7 @@
       "max_drawdown": -0.45789473684210524,
       "calmar": 13.132120836750792,
       "n_obs": 450,
-      "appended": true,
+      "appended": false,
       "caliber": "price_return",
       "status": "ok"
     },
@@ -345,7 +345,7 @@
       "max_drawdown": -0.1534320323014804,
       "calmar": -0.4813073490522428,
       "n_obs": 451,
-      "appended": true,
+      "appended": false,
       "caliber": "price_return",
       "status": "ok"
     },
@@ -365,7 +365,7 @@
       "max_drawdown": -0.8613104885390137,
       "calmar": -0.13073264809324942,
       "n_obs": 373,
-      "appended": true,
+      "appended": false,
       "caliber": "price_return",
       "status": "ok"
     },
@@ -385,7 +385,7 @@
       "max_drawdown": -0.39869421945736194,
       "calmar": 3.167011207169531,
       "n_obs": 450,
-      "appended": true,
+      "appended": false,
       "caliber": "price_return",
       "status": "ok"
     },
@@ -405,7 +405,7 @@
       "max_drawdown": -0.7890706695901502,
       "calmar": -0.0382387024228968,
       "n_obs": 450,
-      "appended": true,
+      "appended": false,
       "caliber": "price_return",
       "status": "ok"
     },
@@ -425,7 +425,7 @@
       "max_drawdown": -0.2678571428571428,
       "calmar": 2.578201494177443,
       "n_obs": 447,
-      "appended": true,
+      "appended": false,
       "caliber": "price_return",
       "status": "ok"
     },
@@ -445,7 +445,7 @@
       "max_drawdown": -0.8643961395042772,
       "calmar": -0.6868839786871447,
       "n_obs": 450,
-      "appended": true,
+      "appended": false,
       "caliber": "price_return",
       "status": "ok"
     },
@@ -465,7 +465,7 @@
       "max_drawdown": -0.8115906627379734,
       "calmar": -0.2721782372002867,
       "n_obs": 451,
-      "appended": true,
+      "appended": false,
       "caliber": "price_return",
       "status": "ok"
     },
@@ -485,7 +485,7 @@
       "max_drawdown": -0.767037552155772,
       "calmar": 1.3012527115312629,
       "n_obs": 446,
-      "appended": true,
+      "appended": false,
       "caliber": "price_return",
       "status": "ok"
     },
@@ -505,7 +505,7 @@
       "max_drawdown": -0.02830755232029125,
       "calmar": 0.68366747322123,
       "n_obs": 447,
-      "appended": true,
+      "appended": false,
       "caliber": "price_return",
       "status": "ok"
     },
@@ -525,7 +525,7 @@
       "max_drawdown": -0.39365740173870456,
       "calmar": -0.23250101046910476,
       "n_obs": 447,
-      "appended": true,
+      "appended": false,
       "caliber": "price_return",
       "status": "ok"
     },
@@ -545,7 +545,7 @@
       "max_drawdown": -0.5889025695931478,
       "calmar": 0.4764609856972709,
       "n_obs": 447,
-      "appended": true,
+      "appended": false,
       "caliber": "price_return",
       "status": "ok"
     },
@@ -556,16 +556,16 @@
       "type": "crypto",
       "start_date": "2019-03-21",
       "first_date": "2019-03-21",
-      "last_date": "2026-12-10",
+      "last_date": "2026-12-11",
       "base_close": 55.14,
-      "last_close": 748.65,
-      "cum_return": 12.577257889009793,
-      "market_value": 13577257.889009792,
-      "annualized": 0.40175222458464765,
+      "last_close": 717.36,
+      "cum_return": 12.009793253536452,
+      "market_value": 13009793.253536452,
+      "annualized": 0.39386091644640064,
       "max_drawdown": -0.9428142870535295,
-      "calmar": 0.42612021275175865,
-      "n_obs": 2813,
-      "appended": false,
+      "calmar": 0.4177502630738546,
+      "n_obs": 2814,
+      "appended": true,
       "caliber": "utc_daily_close",
       "status": "ok",
       "pair": "ZECUSDT"
@@ -586,7 +586,7 @@
       "max_drawdown": -0.3007915567282322,
       "calmar": 0.26733582969600445,
       "n_obs": 447,
-      "appended": true,
+      "appended": false,
       "caliber": "price_return",
       "status": "ok"
     },
@@ -606,7 +606,7 @@
       "max_drawdown": -0.7474397092831186,
       "calmar": -0.10383511937513422,
       "n_obs": 447,
-      "appended": true,
+      "appended": false,
       "caliber": "price_return",
       "status": "ok"
     },
@@ -626,7 +626,7 @@
       "max_drawdown": -0.1646273433927754,
       "calmar": 0.6263905312132584,
       "n_obs": 456,
-      "appended": true,
+      "appended": false,
       "caliber": "price_return",
       "status": "ok"
     },
@@ -646,7 +646,7 @@
       "max_drawdown": -0.2631578947368419,
       "calmar": 0.15179978290024235,
       "n_obs": 447,
-      "appended": true,
+      "appended": false,
       "caliber": "price_return",
       "status": "ok"
     },
@@ -666,7 +666,7 @@
       "max_drawdown": -0.7821206304891526,
       "calmar": -0.410211443229817,
       "n_obs": 456,
-      "appended": true,
+      "appended": false,
       "caliber": "price_return",
       "status": "ok"
     },
@@ -686,7 +686,7 @@
       "max_drawdown": -0.4013013846485953,
       "calmar": 0.5461490992089173,
       "n_obs": 2389,
-      "appended": true,
+      "appended": false,
       "caliber": "cumulative_nav",
       "status": "ok",
       "unit_nav": 7.0782
@@ -707,7 +707,7 @@
       "max_drawdown": -0.22954593786934296,
       "calmar": 0.0649963660459419,
       "n_obs": 449,
-      "appended": true,
+      "appended": false,
       "caliber": "price_return",
       "status": "ok"
     },
@@ -727,7 +727,7 @@
       "max_drawdown": -0.16341171848503866,
       "calmar": 0.629377138159395,
       "n_obs": 456,
-      "appended": true,
+      "appended": false,
       "caliber": "price_return",
       "status": "ok"
     }
@@ -1450,10 +1450,10 @@
       },
       "first_date": "2026-09-24",
       "last_date": "2026-12-12",
-      "cum_return": -0.20118212102590638,
-      "market_value": 798817.8789740936,
-      "annualized": -0.6460227739819511,
-      "max_drawdown": -0.26278194666930477,
+      "cum_return": -0.20340300938124845,
+      "market_value": 796596.9906187515,
+      "annualized": -0.6505499741652724,
+      "max_drawdown": -0.2648315740413071,
       "status": "ok"
     },
     {
@@ -2922,9 +2922,9 @@
       },
       "first_date": "2026-09-24",
       "last_date": "2026-12-12",
-      "cum_return": -0.36930296035450116,
-      "market_value": 630697.0396454989,
-      "annualized": -0.8812898360927626,
+      "cum_return": -0.39566308908021763,
+      "market_value": 604336.9109197824,
+      "annualized": -0.9025544505060012,
       "max_drawdown": -0.4841157663207384,
       "status": "ok"
     },
