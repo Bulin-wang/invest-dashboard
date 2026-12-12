@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T00:46:00.298966+00:00",
+  "updated_at": "2026-12-12T15:32:42.198229+00:00",
   "base_currency": "CNY",
   "caliber": "price_return",
   "source": "sina/tencent",
@@ -184,7 +184,7 @@
       "max_drawdown": -0.8099028956346777,
       "calmar": -0.7060151428370949,
       "n_obs": 601,
-      "appended": true,
+      "appended": false,
       "caliber": "utc_daily_close",
       "status": "ok",
       "pair": "ONDOUSDT"
@@ -565,7 +565,7 @@
       "max_drawdown": -0.9428142870535295,
       "calmar": 0.4177502630738546,
       "n_obs": 2814,
-      "appended": true,
+      "appended": false,
       "caliber": "utc_daily_close",
       "status": "ok",
       "pair": "ZECUSDT"
