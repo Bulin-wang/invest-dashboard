@@ -4,10 +4,10 @@
   "name": "易方达供给改革混合A",
   "source": "eastmoney",
   "caliber": "cumulative_nav",
-  "fetched_at": "2026-12-19T06:06:34",
+  "fetched_at": "2026-12-21T17:07:51",
   "first_date": "2017-01-24",
-  "last_date": "2026-12-17",
-  "n": 2394,
+  "last_date": "2026-12-20",
+  "n": 2395,
   "nav": [
     {
       "date": "2017-01-24",
@@ -16765,6 +16765,13 @@
       "close": 7.1319,
       "unit": 7.1319,
       "pct": -0.29,
+      "detail": null
+    },
+    {
+      "date": "2026-12-20",
+      "close": 7.1582,
+      "unit": 7.1582,
+      "pct": 0.37,
       "detail": null
     }
   ]
