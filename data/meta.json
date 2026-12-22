@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T07:29:48.958205+00:00",
+  "updated_at": "2026-12-22T15:16:08.876898+00:00",
   "base_currency": "CNY",
   "caliber": "price_return",
   "source": "sina/tencent",
@@ -24,7 +24,7 @@
       "max_drawdown": -0.22235317226478102,
       "calmar": 0.033963535729874865,
       "n_obs": 455,
-      "appended": true,
+      "appended": false,
       "caliber": "price_return",
       "status": "ok"
     },
@@ -44,7 +44,7 @@
       "max_drawdown": -0.6479556479556479,
       "calmar": 0.15873567252196652,
       "n_obs": 453,
-      "appended": true,
+      "appended": false,
       "caliber": "price_return",
       "status": "ok"
     },
@@ -104,7 +104,7 @@
       "max_drawdown": -0.7358980524164462,
       "calmar": -0.1107476507936367,
       "n_obs": 453,
-      "appended": true,
+      "appended": false,
       "caliber": "price_return",
       "status": "ok"
     },
@@ -124,7 +124,7 @@
       "max_drawdown": -0.2847769028871391,
       "calmar": -0.16410953202553963,
       "n_obs": 453,
-      "appended": true,
+      "appended": false,
       "caliber": "price_return",
       "status": "ok"
     },
@@ -144,7 +144,7 @@
       "max_drawdown": -0.28648968776330075,
       "calmar": 0.14569718520410946,
       "n_obs": 455,
-      "appended": true,
+      "appended": false,
       "caliber": "price_return",
       "status": "ok"
     },
@@ -164,7 +164,7 @@
       "max_drawdown": -0.6438902743142144,
       "calmar": -0.5209372955711952,
       "n_obs": 453,
-      "appended": true,
+      "appended": false,
       "caliber": "price_return",
       "status": "ok"
     },
@@ -184,7 +184,7 @@
       "max_drawdown": -0.8707024757239087,
       "calmar": -0.7513467897916177,
       "n_obs": 608,
-      "appended": true,
+      "appended": false,
       "caliber": "utc_daily_close",
       "status": "ok",
       "pair": "ONDOUSDT"
@@ -265,7 +265,7 @@
       "max_drawdown": -0.23907825252040338,
       "calmar": 0.6859093151665099,
       "n_obs": 453,
-      "appended": true,
+      "appended": false,
       "caliber": "price_return",
       "status": "ok"
     },
@@ -285,7 +285,7 @@
       "max_drawdown": -0.22659780503550675,
       "calmar": 0.5852299078608678,
       "n_obs": 455,
-      "appended": true,
+      "appended": false,
       "caliber": "price_return",
       "status": "ok"
     },
@@ -365,7 +365,7 @@
       "max_drawdown": -0.8613104885390137,
       "calmar": -0.1736344406894961,
       "n_obs": 379,
-      "appended": true,
+      "appended": false,
       "caliber": "price_return",
       "status": "ok"
     },
@@ -425,7 +425,7 @@
       "max_drawdown": -0.2678571428571428,
       "calmar": 2.706503965853562,
       "n_obs": 453,
-      "appended": true,
+      "appended": false,
       "caliber": "price_return",
       "status": "ok"
     },
@@ -485,7 +485,7 @@
       "max_drawdown": -0.767037552155772,
       "calmar": 1.2851570244299715,
       "n_obs": 452,
-      "appended": true,
+      "appended": false,
       "caliber": "price_return",
       "status": "ok"
     },
@@ -505,7 +505,7 @@
       "max_drawdown": -0.02830755232029125,
       "calmar": 0.7068560628536306,
       "n_obs": 453,
-      "appended": true,
+      "appended": false,
       "caliber": "price_return",
       "status": "ok"
     },
@@ -525,7 +525,7 @@
       "max_drawdown": -0.39365740173870456,
       "calmar": -0.2767760506885702,
       "n_obs": 453,
-      "appended": true,
+      "appended": false,
       "caliber": "price_return",
       "status": "ok"
     },
@@ -545,7 +545,7 @@
       "max_drawdown": -0.5889025695931478,
       "calmar": 0.3463527539573954,
       "n_obs": 453,
-      "appended": true,
+      "appended": false,
       "caliber": "price_return",
       "status": "ok"
     },
@@ -565,7 +565,7 @@
       "max_drawdown": -0.9428142870535295,
       "calmar": 0.38552386918503107,
       "n_obs": 2821,
-      "appended": true,
+      "appended": false,
       "caliber": "utc_daily_close",
       "status": "ok",
       "pair": "ZECUSDT"
@@ -586,7 +586,7 @@
       "max_drawdown": -0.3007915567282322,
       "calmar": 0.253021942354472,
       "n_obs": 453,
-      "appended": true,
+      "appended": false,
       "caliber": "price_return",
       "status": "ok"
     },
@@ -606,7 +606,7 @@
       "max_drawdown": -0.7474397092831186,
       "calmar": -0.1450179387406664,
       "n_obs": 453,
-      "appended": true,
+      "appended": false,
       "caliber": "price_return",
       "status": "ok"
     },
@@ -646,7 +646,7 @@
       "max_drawdown": -0.2631578947368419,
       "calmar": 0.16992577337984408,
       "n_obs": 453,
-      "appended": true,
+      "appended": false,
       "caliber": "price_return",
       "status": "ok"
     },
@@ -677,19 +677,19 @@
       "type": "fund",
       "start_date": "2017-01-24",
       "first_date": "2017-01-24",
-      "last_date": "2026-12-20",
+      "last_date": "2026-12-21",
       "base_close": 1.0,
-      "last_close": 7.1582,
-      "cum_return": 6.1582,
-      "market_value": 7158200.0,
-      "annualized": 0.2198862961380832,
+      "last_close": 7.1244,
+      "cum_return": 6.1244,
+      "market_value": 7124400.0,
+      "annualized": 0.219236571008548,
       "max_drawdown": -0.4013013846485953,
-      "calmar": 0.5479330611595806,
-      "n_obs": 2395,
-      "appended": false,
+      "calmar": 0.5463140158375613,
+      "n_obs": 2396,
+      "appended": true,
       "caliber": "cumulative_nav",
       "status": "ok",
-      "unit_nav": 7.1582
+      "unit_nav": 7.1244
     },
     "cn_index_000300": {
       "name": "沪深300",
@@ -707,7 +707,7 @@
       "max_drawdown": -0.22954593786934296,
       "calmar": 0.044109512670447104,
       "n_obs": 455,
-      "appended": true,
+      "appended": false,
       "caliber": "price_return",
       "status": "ok"
     },
@@ -3478,9 +3478,9 @@
       },
       "first_date": "2026-09-24",
       "last_date": "2026-12-22",
-      "cum_return": -0.08881223029824725,
-      "market_value": 911187.7697017527,
-      "annualized": -0.3172943922353634,
+      "cum_return": -0.0931147290571418,
+      "market_value": 906885.2709428582,
+      "annualized": -0.33042735955014935,
       "max_drawdown": -0.1367106617039926,
       "status": "ok"
     },
